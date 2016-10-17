@@ -4,4 +4,4 @@
 | Double DQN | `rl.agents.DQNAgent` | Discrete or Continuous | Discrete | [\[3\]](http://arxiv.org/abs/1509.06461) |
 | DDPG | `rl.agents.DDPGAgent` | Discrete or Continuous | Continuous | [\[4\]](http://arxiv.org/abs/1509.02971) |
 | Continuous DQN (NAF) | `rl.agents.ContinuousDQNAgent` | Discrete or Continuous | Continuous | [\[5\]](http://arxiv.org/abs/1603.00748) |
-| CEM | `rl.agents.CEMAgent` | Discrete or Continuous | Discrete or Discrete | [\[6\]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.81.6579&rep=rep1&type=pdf) |
+| CEM | `rl.agents.CEMAgent` | Discrete or Continuous | Discrete or Continuous | [\[6\]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.81.6579&rep=rep1&type=pdf) |
