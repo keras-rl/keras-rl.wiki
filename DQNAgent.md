@@ -2,7 +2,7 @@ An implementation of the DQN agent as described in Mnih (2013) and Mnih (2015).
 * http://arxiv.org/pdf/1312.5602.pdf
 * http://arxiv.org/abs/1509.06461
 
-# DQNAgent(*args, **kwargs)
+# DQNAgent(**args, ****kwargs)
 * model - a Keras model
 * nb_actions - the number of discrete actions defined in the model output
 * memory - a buffer for storing action replays
