@@ -10,4 +10,4 @@
 ### Agent.fit(\*args, \*\*kwargs)
 * env - OpenAI-Gym compat environment
 * nb_steps - the number of steps to train for
-* action_repition - aka. frame skipping, the number of times each selected action should be performed in the environment before a new action is selected
+* action_repetion - aka. frame skipping, the number of times each selected action should be performed in the environment before a new action is selected
