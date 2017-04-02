@@ -1,1 +1,1 @@
-Welcome to the keras-rl wiki!
+**Please refer to the [documentation](http://keras-rl.readthedocs.org).**
